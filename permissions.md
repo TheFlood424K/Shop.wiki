@@ -77,7 +77,7 @@ permissions:
     default: op
 
   shop.operator:
-    description: Allows access to operator actions like setting currency, setting the gamble item, reloading configs, creating gamble/admin shops, etc.
+    description: Allows access to operator actions like setting currency, setting the gamble item, reloading configs, creating gamble/admin shops, and viewing or converting the log database (/shop data), etc.
     default: op
 ```
 
@@ -111,7 +111,7 @@ shop.gui.teleport:
 
 ### Operators
 
-Grant `shop.operator` only to trusted staff. It enables sensitive actions such as reloading configuration, changing currency, setting gamble items, and creating operator-controlled admin shops.
+Grant `shop.operator` only to trusted staff. It enables sensitive actions such as reloading configuration, changing currency, setting gamble items, creating operator-controlled admin shops, and viewing or converting the log database with `/shop data`.
 
 ## Dynamic Build Limits
 
